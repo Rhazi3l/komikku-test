@@ -27,7 +27,7 @@ jobs:
         run: ./gradlew spotlessCheck
 
       - name: Unit tests for the MangaBaka covers
-        run: ./gradlew :app:testReleaseUnitTest --tests 'eu.kanade.tachiyomi.data.cover.*'
+        run: ./gradlew :app:testDebugUnitTest --tests 'eu.kanade.tachiyomi.data.cover.*'
 
       - name: Build release APK (no telemetry, no updater)
         run: ./gradlew assembleRelease
